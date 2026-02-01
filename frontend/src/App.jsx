@@ -4,7 +4,7 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/payment" element={<PaymentGateway />} />
+        <Route path="/" element={<PaymentGateway />} />
       </Routes>
     </Router>
       
